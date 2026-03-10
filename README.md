@@ -25,14 +25,14 @@ I am a Data Analyst skilled in transforming complex data into actionable insight
 - Performed exploratory data analysis and created visualizations.
 - Identified top-performing product categories contributing ~40% of total sales.
 
-🔗 Project Link: []
+🔗 Project Link: [https://github.com/Anurag1993-git/Blinkit-Data-Analysis-Python-Project]
 
 ### 2️⃣ Zepto SQL Data Analysis
 - Performed sales analysis using SQL queries on quick-commerce dataset.
 - Identified top-selling SKUs and customer order patterns.
 - Generated insights on product performance and revenue contribution.
 
-🔗 Project Link: [GitHub Repository]
+🔗 Project Link: []
 
 ---
 
