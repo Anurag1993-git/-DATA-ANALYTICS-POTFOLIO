@@ -32,7 +32,7 @@ I am a Data Analyst skilled in transforming complex data into actionable insight
 - Identified top-selling SKUs and customer order patterns.
 - Generated insights on product performance and revenue contribution.
 
-🔗 Project Link: []
+🔗 Project Link: [https://github.com/Anurag1993-git/Zepto--SQL-Data-Analysis-Project]
 
 ---
 
